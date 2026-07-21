@@ -1,0 +1,38 @@
+[
+    {
+        "id": "dev-tools",
+        "name": "开发工具",
+        "icon": "ri-code-s-slash-line",
+        "sort": 1
+    },
+    {
+        "id": "online-tools",
+        "name": "在线工具",
+        "icon": "ri-tools-line",
+        "sort": 2
+    },
+    {
+        "id": "design",
+        "name": "设计资源",
+        "icon": "ri-palette-line",
+        "sort": 3
+    },
+    {
+        "id": "docs",
+        "name": "文档教程",
+        "icon": "ri-book-open-line",
+        "sort": 4
+    },
+    {
+        "id": "ai-tools",
+        "name": "AI 工具",
+        "icon": "ri-robot-2-line",
+        "sort": 5
+    },
+    {
+        "id": "hosting",
+        "name": "云服务",
+        "icon": "ri-cloud-line",
+        "sort": 6
+    }
+]
