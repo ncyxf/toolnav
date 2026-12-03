@@ -218,5 +218,18 @@
         "id": "93fe69eb",
         "click_count": 0,
         "created_at": "2026-07-18 17:29:10"
+    },
+    {
+        "id": "8d6c4538",
+        "title": "BotsTest",
+        "url": "https://botstest.com/",
+        "description": "查找机器人学习路线、具身智能模型、数据集及评测基准，并查看机型规格的来源。",
+        "icon": "",
+        "category_id": "docs",
+        "click_count": 0,
+        "is_top": false,
+        "sort": 17,
+        "created_at": "2026-12-02 22:15:50",
+        "is_hidden": false
     }
 ]
